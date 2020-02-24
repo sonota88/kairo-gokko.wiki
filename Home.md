@@ -1,0 +1,1 @@
+https://sonota88.github.io/kairo-gokko/pages/index.html
